@@ -3,4 +3,4 @@
 - `WINTER`
 - `SPRING`
 - `SUMMER`
-- `AUGUST
+- `AUGUST`
