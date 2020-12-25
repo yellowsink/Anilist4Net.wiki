@@ -1,7 +1,7 @@
 # `class User`
 The `User` class represents a user on Anilist.
 ## How to get
-Use the client's `GetUserById()` and `GetUserByName()` tasks.
+Use the [`Client`](client)'s `GetUserById()` and `GetUserByName()` tasks.
 ## What data it contains
 - `Id` (`int`) The ID of the user.
 - `Name` (`string`) The user's username
