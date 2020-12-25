@@ -1,0 +1,58 @@
+# `class Media`
+The `Media` class represents an anime or manga on Anilist.
+## How to get
+Use the [`Client`](client)'s `GetMediaById()` and `GetMediaByMalId()` tasks.
+## What data it contains
+- `Id` (`int`) The ID of the media
+- `IdMal` (`int`) The ID of the media on MyAnimeList
+- `RomajiTitle` (`string`) The title of the media in [Romaji](https://en.wikipedia.org/wiki/Romaji)
+- `EnglishTitle` (`string`) The title of the media in English
+- `NativeTitle` (`string`) The title of the media in the native language (usually Japanese)
+- `Type` ([`MediaTypes`](MediaTypes)) The type of the media (anime, manga, etc.)
+- `Format` ([`MediaFormats`](MediaFormats)) The format of the media (TV, OVA, etc.)
+- `Status` ([`MediaStatuses`](MediaStatuses)) The status of the media (Airing, Finished, etc.)
+- `DescriptionMd` (`string`) The media description in Markdown
+- `DescriptionHtml` (`string`) The media description in HTML
+- `Season` ([`Seasons`](Seasons)) The season of the media (spring, summer, autumn / fall, winter)
+- `SeasonYear` (`int?`) The year of the media's season
+- `SeasonInt` (`int?`) The season and year as one integer: year in two digits then the season as a number (format YYS)
+- `Episodes` (`int?`) The amount of episodes the anime has
+- `Duration` (`int?`) Roughly the amount of time it takes to watch the anime
+- `Chapters` (`int?`) The amount of chapters the manga has
+- `Volumes` (`int?`) The amount of volumes the manga has
+- `CountryOfOrigin` (`string`) The country of origin for the media, as a two-letter ISO country code
+- `IsLicensed` (`bool`) If the media is licensed (By Funimation, Viz, etc.)
+- `Source` ([`MediaSources`](MediaSources)) The source of the media (anime adaptation of manga? original story?)
+- `Hashtag` (`string`) Official Twitter hashtags
+- `Trailer` ([`MediaTrailer`](MediaTrailer)) The official trailer for the media
+- `UpdatedAt` (`int`) When the media's metadata was last changed
+- `CoverImageExtraLarge` (`string`) The URL of the media's cover image (extra large)
+- `CoverImageLarge` (`string`) The URL of the media's cover image (large)
+- `CoverImageMedium` (`string`) The URL of the media's cover image (medium)
+- `CoverImageColour` (`string`) The URL of the media's cover image colour
+- `BannerImage` (`string`) The URL of the media's banner image
+- `Genres` (`string[]`) The media's genres
+- `Synonyms` (`string[]`) Synonyms for the media
+- `AverageScore` (`int`) The weighted average score awarded by users
+- `MeanScore` (`int`) The true mean average score awarded by users
+- `Popularity` (`int`) How popular the media is
+- `IsLocked` (`bool`) If the media is blocked from being added to lists etc (usually items pending deletion)
+- `Trending` (`int`) The media's rank on the trending charts
+- `Favourites` (`int`) How many users have favourited the media
+- `Tags` ([`MediaTag[]`](MediaTag)) The tags of the media
+- `IsAdult` (`bool`) If the media adult only / 18+ content
+- `NextAiringEpisode` ([`AiringSchedule`](AiringSchedule)) The next airing episode
+- `MediaAiringSchedule` (`int[]`) The airing schedule IDs for all the media's episodes
+- `ExternalLinks` ([`MediaExternalLink[]`](MediaExternalLink)) The media's external links. Usually streaming site pages
+- `StreamingEpisodes` ([`MediaStreamingEpisode[]`](MediaStreamingEpisode)) Links to stream episodes
+- `Rankings` ([`MediaRanking[]`](MediaRanking)) The rankings of the media
+- `Stats` ([`MediaStats`](MediaStats)) The score and status distributions of the media
+- `SiteUrl` (`string`) The URL of the media's Anilist page
+- `AutoCreateForumThread` (`bool`) Whether new episodes of this media auto create forum threads
+- `IsRecommendationBlocked` (`bool`) If the media is blocked from being recommended from / to
+- `AiringStartDate` (`DateTime`) The start date of the media
+- `AiringEndDate` (`DateTime`) The end date of the media
+- `MediaTrends` ([`MediaTrend`](MediaTrend)) The media's trending chart history
+- `Reviews` (`int[]`) The IDs of the media's reviews
+- `Recommendations` (`int[]`) The IDs of the media's recommendations
+- `Characters` (`int[]`) The IDs of the media's characters
