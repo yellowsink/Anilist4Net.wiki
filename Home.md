@@ -5,7 +5,7 @@ To view documentation on available types, use a link below:
 - [Studios](studio)
 - [Staff](staff)
 - [Characters](character)
-- [Airing schedules](airschedule)
+- [Airing schedules](airingschedule)
 - [Reviews](review)
 - [Recommendations](recommend)
 To view documentation on the client, and work your way from there, [view the client documentation](client)
