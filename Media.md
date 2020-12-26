@@ -13,7 +13,7 @@ Use the [`Client`](client)'s `GetMediaById()` and `GetMediaByMalId()` tasks.
 - `Status` ([`MediaStatuses`](MediaStatuses)) The status of the media (Airing, Finished, etc.)
 - `DescriptionMd` (`string`) The media description in Markdown
 - `DescriptionHtml` (`string`) The media description in HTML
-- `Season` ([`Seasons`](Seasons)) The season of the media (spring, summer, autumn / fall, winter)
+- `Season` ([`Seasons?`](Seasons)) The season of the media (spring, summer, autumn / fall, winter)
 - `SeasonYear` (`int?`) The year of the media's season
 - `SeasonInt` (`int?`) The season and year as one integer: year in two digits then the season as a number (format YYS)
 - `Episodes` (`int?`) The amount of episodes the anime has
