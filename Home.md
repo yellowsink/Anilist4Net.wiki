@@ -7,5 +7,5 @@ To view documentation on available types, use a link below:
 - [Characters](character)
 - [Airing schedules](airingschedule)
 - [Reviews](review)
-- [Recommendations](recommend)
+- [Recommendations](recommend)  
 To view documentation on the client, and work your way from there, [view the client documentation](client)
